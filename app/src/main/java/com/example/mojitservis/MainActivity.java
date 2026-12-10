@@ -1,6 +1,8 @@
 package com.example.mojitservis;
 
 import android.os.Bundle;
+import android.content.Intent;
+import android.view.View;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -20,5 +22,29 @@ public class MainActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+        findViewById(R.id.slikaRacunalnik).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                odpriRezervacijo(getString(R.string.racunalnik));
+            }
+        });
+        findViewById(R.id.slikaTelefon).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                odpriRezervacijo(getString(R.string.telefon));
+            }
+        });
+        findViewById(R.id.slikaTiskalnik).setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                odpriRezervacijo(getString(R.string.tiskalnik));
+            }
+        });
+    }
+
+    private void odpriRezervacijo(String naprava) {
+        Intent intent = new Intent(MainActivity.this, RezervacijaActivity.class);
+        intent.putExtra("naprava", naprava);
+        startActivity(intent);
     }
 }

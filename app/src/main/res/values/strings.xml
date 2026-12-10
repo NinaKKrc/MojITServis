@@ -1,3 +1,53 @@
 <resources>
-    <string name="app_name">MojITServis</string>
+    <string name="app_name">Moj IT servis</string>
+    <string name="izberite_napravo">Izberite napravo</string>
+    <string name="izbira_opis">Za katero napravo potrebujete servis? Pritisnite na sliko.</string>
+    <string name="racunalnik">Računalnik</string>
+    <string name="telefon">Telefon</string>
+    <string name="tiskalnik">Tiskalnik</string>
+    <string name="racunalnik_opis">Diagnostika, popravilo ali nadgradnja.</string>
+    <string name="telefon_opis">Pregled in odprava napak.</string>
+    <string name="tiskalnik_opis">Pomoč pri tiskanju in vzdrževanju.</string>
+    <string name="potek_rezervacije">Izberite napravo, izpolnite obrazec in potrdite zahtevek.</string>
+    <string name="naslov_rezervacije">Rezervacija • %1$s</string>
+    <string name="nazaj">Nazaj</string>
+    <string name="kontaktni_podatki">Kontaktni podatki</string>
+    <string name="vnos_opis">Izpolnite vsa polja za rezervacijo termina.</string>
+    <string name="ime">Ime in priimek</string>
+    <string name="ime_hint">Vnesite ime in priimek</string>
+    <string name="eposta">E-pošta</string>
+    <string name="eposta_hint">ime@primer.si</string>
+    <string name="telefon_hint">031 555 123</string>
+    <string name="vrsta_posega">Vrsta posega</string>
+    <string-array name="posegi">
+        <item>Diagnostika</item>
+        <item>Popravilo</item>
+        <item>Nadgradnja</item>
+        <item>Drugo</item>
+    </string-array>
+    <string name="opis_tezave">Opis težave</string>
+    <string name="opis_hint">Opišite težavo z napravo</string>
+    <string name="termin">Termin obiska</string>
+    <string name="izberi_datum">Izberi datum</string>
+    <string name="izberi_uro">Izberi uro</string>
+    <string name="datum_izpis">Datum: %1$s</string>
+    <string name="ura_izpis">Ura: %1$s</string>
+    <string name="nacin_kontakta">Želeni način kontakta</string>
+    <string name="klic">Telefonski klic</string>
+    <string name="sms">SMS</string>
+    <string name="kontakt_izbran">Način kontakta: %1$s</string>
+    <string name="potrdi_rezervacijo">POTRDI REZERVACIJO</string>
+    <string name="opomba">Rezervacija je demonstracijska. Podatki se ne pošljejo servisu.</string>
+    <string name="obvezno_polje">Izpolnite to polje.</string>
+    <string name="napacna_eposta">Vnesite veljaven e-poštni naslov.</string>
+    <string name="manjka_datum">Izberite datum obiska.</string>
+    <string name="manjka_ura">Izberite uro obiska.</string>
+    <string name="datum_preteklost">Datum ne sme biti v preteklosti.</string>
+    <string name="ura_preteklost">Izbrani termin je že v preteklosti.</string>
+    <string name="manjka_kontakt">Izberite način kontakta.</string>
+    <string name="potrditev_naslov">Potrditev zahtevka</string>
+    <string name="povzetek">Naprava: %1$s\nVrsta posega: %2$s\nIme: %3$s\nE-pošta: %4$s\nTelefon: %5$s\nOpis težave: %6$s\nTermin: %7$s ob %8$s\nNačin kontakta: %9$s\n\nŽelite potrditi rezervacijo?</string>
+    <string name="potrdi">POTRDI</string>
+    <string name="preklici">PREKLIČI</string>
+    <string name="uspesno">Demonstracijska rezervacija je uspešno oddana.</string>
 </resources>

@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <TextView android:id="@+id/naslovRezervacije" style="@style/NaslovZaslona" />
+
+    <ScrollView
+        android:id="@+id/obrazec"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:focusableInTouchMode="true"
+            android:padding="20dp">
+
+            <Button
+                android:id="@+id/gumbNazaj"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/nazaj" />
+            <TextView style="@style/NaslovRazdelka" android:text="@string/kontaktni_podatki" />
+            <TextView style="@style/Opis" android:text="@string/vnos_opis" />
+
+            <TextView style="@style/OznakaPolja" android:text="@string/ime" />
+            <EditText
+                android:id="@+id/vnosIme"
+                style="@style/VnosnoPolje"
+                android:hint="@string/ime_hint"
+                android:autofillHints="personName"
+                android:inputType="textPersonName|textCapWords"
+                android:maxLines="1" />
+
+            <TextView style="@style/OznakaPolja" android:text="@string/eposta" />
+            <EditText
+                android:id="@+id/vnosEposta"
+                style="@style/VnosnoPolje"
+                android:hint="@string/eposta_hint"
+                android:autofillHints="emailAddress"
+                android:inputType="textEmailAddress"
+                android:maxLines="1" />
+
+            <TextView style="@style/OznakaPolja" android:text="@string/telefon" />
+            <EditText
+                android:id="@+id/vnosTelefon"
+                style="@style/VnosnoPolje"
+                android:hint="@string/telefon_hint"
+                android:autofillHints="phone"
+                android:inputType="phone"
+                android:maxLines="1" />
+
+            <TextView style="@style/OznakaPolja" android:labelFor="@id/izbiraPosega" android:text="@string/vrsta_posega" />
+            <Spinner
+                android:id="@+id/izbiraPosega"
+                style="@style/VnosnoPolje"
+                android:spinnerMode="dropdown" />
+
+            <TextView style="@style/OznakaPolja" android:text="@string/opis_tezave" />
+            <EditText
+                android:id="@+id/vnosOpis"
+                style="@style/VnosnoPolje"
+                android:gravity="top|start"
+                android:hint="@string/opis_hint"
+                android:importantForAutofill="no"
+                android:inputType="textCapSentences|textAutoCorrect|textMultiLine"
+                android:minLines="4" />
+
+            <TextView
+                style="@style/NaslovRazdelka"
+                android:layout_marginTop="24dp"
+                android:text="@string/termin" />
+            <Button
+                android:id="@+id/gumbDatum"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/izberi_datum" />
+            <Button
+                android:id="@+id/gumbUra"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/izberi_uro" />
+
+            <TextView
+                style="@style/NaslovRazdelka"
+                android:layout_marginTop="24dp"
+                android:text="@string/nacin_kontakta" />
+            <RadioGroup
+                android:id="@+id/izbiraKontakta"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+                <RadioButton
+                    android:id="@+id/kontaktEposta"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:text="@string/eposta" />
+                <RadioButton
+                    android:id="@+id/kontaktKlic"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:text="@string/klic" />
+                <RadioButton
+                    android:id="@+id/kontaktSms"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:text="@string/sms" />
+            </RadioGroup>
+
+            <Button
+                android:id="@+id/gumbPotrdi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="@string/potrdi_rezervacijo" />
+            <TextView
+                style="@style/Opis"
+                android:layout_marginTop="16dp"
+                android:text="@string/opomba" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

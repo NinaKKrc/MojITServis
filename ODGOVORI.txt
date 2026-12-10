@@ -1,0 +1,20 @@
+1. inputType določa vrsto vnosa in tipkovnice. textEmailAddress je za
+   e-poštni naslov, phone za telefonsko številko, textMultiLine pa omogoča
+   pisanje besedila v več vrsticah.
+
+2. ArrayAdapter poveže seznam podatkov s Spinnerjem. Spinner prikaže možnosti,
+   onItemSelected() pa se pokliče ob izbiri in v njem shranimo izbrani poseg.
+
+3. RadioGroup združi RadioButtone, tako da je izbrana samo ena možnost.
+   Ko izberemo drugo, se prejšnja odznači.
+
+4. AlertDialog uporabimo za sporočilo ali potrditev. DatePickerDialog je
+   namenjen izbiri datuma, TimePickerDialog pa izbiri ure.
+
+5. Ustvarimo Intent za RezervacijaActivity. Z intent.putExtra("naprava", naprava)
+   dodamo izbrano napravo. V drugi dejavnosti jo preberemo z
+   getIntent().getStringExtra("naprava").
+
+6. Potrditvena veja se izvede ob pritisku na POTRDI v pogovornem oknu in
+   pokaže Toast o uspešni demonstracijski oddaji. PREKLIČI zapre okno,
+   vneseni podatki pa ostanejo v obrazcu. Okno se odpre samo, če so podatki ustrezni.
